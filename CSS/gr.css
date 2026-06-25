@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.linear{
+    width: 40%;
+    height: 400px;
+    background: linear-gradient(navy,blue,lightblue,white);
+    border-radius: 40%;
+
+}
+.linear2{
+     width: 40%;
+    height: 400px;
+    border-radius: 30%;
+    background: linear-gradient(to top,grey,gray,white,white);
+}
+.linear3{
+    width: 40%;
+    height: 400px;
+    border-radius: 30%;
+    background: linear-gradient(to bottom,rebeccapurple,brown,white,pink);
+}
+.backdoor{
+    width: 10%;
+    height: 100vh;
+    border-radius: 0;
+    background: linear-gradient(green,white ,green ,);
+}
+.radial{
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(drkgreen 20%,white 50%,darkgreen 60%);
+    border-radius: 60%;
+}
+
+.boxshadow{
+    width: 400px;
+    height: 400px;
+    border-radius: 30px;
+    
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

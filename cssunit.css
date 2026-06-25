@@ -1,0 +1,24 @@
+*{
+    background-color: darkgrey;
+}
+
+
+
+.gta5{
+    font-size: 1em;
+    color: hotpink;
+}
+.gta6{
+    color: yellow;
+    font-size: 1rem;
+}
+.bigcontainer{
+    width: 100vw;
+    height: 50vh;
+}
+.inner circle{
+    background-color: blue;
+    width: 40%;
+    height: 30%;
+    
+}

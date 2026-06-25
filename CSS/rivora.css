@@ -1,0 +1,378 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+body{
+    background-color: #F6F6F6;
+}
+.nav{
+    background-color: #F6F6F6;
+     display: flex;
+height: 10vh;
+}
+.img{
+    margin-right: 100px;
+    margin-left: 80px;
+    padding-top:10px ;
+}
+.icon{
+font: size 20px; ;
+}
+.list{
+font-size: 13px;
+font-weight: 700;
+color: rgb(28, 28, 29);
+margin-right: 200px;
+}
+.nav ul{
+    display: flex;
+    right: 300px;
+gap: 30px;
+justify-content: space-around;
+    list-style-type: none;
+    padding: 20px 0px 20px 0px;
+}
+.drop{
+    background-color:white;
+    line-height: 20px;
+    width: 120px;
+    height: auto;
+    padding: 10px;
+    display: none;
+    font-size: 12px;
+    font-size: 100;
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+}
+.reserve{
+    margin-top: 15px;
+    width: 90px;
+    height: 27px;
+    border-radius: 30px;
+    border-style: hidden;
+    color: white;
+    background-color: #CAA05C;
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+
+}
+.sub1:hover .drop{
+    display: block ;
+}
+.big{
+    margin-left:4px;
+width: calc(100% - 10px);
+background-color: rosybrown;
+height: 130vh;
+border-radius: 10px;
+margin-bottom: 60px;
+    
+}
+.text1{
+font-size: 96px;
+font-weight: 500;
+line-height: 96px;
+color: rgb(255, 255, 255);
+padding:120px 0px 10px 30px;
+font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+
+
+}
+.text2{
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 30.4px;
+color: rgb(255, 255, 255);
+padding:10px 0px 10px 150px
+
+}
+.reserve2{
+    margin-top: 15px;
+    width: 130px;
+    height: 33px;
+    border-radius: 30px;
+    border-style: hidden;
+    color: white;
+    background-color: #CAA05C;
+    margin:0px 0px 10px 150px;
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 15px;
+font-weight: 700;
+line-height: 30.4px;
+color: rgb(255, 255, 255);
+
+}
+ .content{
+    margin-left: 70px;
+    margin-bottom: 90px;
+
+} 
+.content1{
+     margin-left: 410px;
+     margin-bottom: 10px;
+     font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 17px;
+font-weight: 600;
+line-height: 25.5px;
+color: rgb(202, 160, 92);
+
+    
+}
+.content2{
+font-size: 48px;
+font-weight: 500;
+line-height: 57.6px;
+color: rgb(28, 28, 29);
+     margin-left: 330px;
+     margin-bottom: 30px;
+     font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+}
+.content3{
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 30.4px;
+color: rgb(89, 88, 93);
+    margin-left: 230px;
+     margin-bottom: 10px;
+}
+.img2{
+    border-radius: 20px;
+}
+.img3{
+    border-radius: 20px;
+    position: relative;
+   
+
+}
+.big2{
+margin-left: 59px;
+margin-right: 90px;
+display: flex;
+justify-content: space-between; 
+gap: 30px;
+margin-bottom: 30px;
+}
+/* .img2:hover{
+    transform: scale(1.1);
+}
+.img3:hover{
+    transform: scale(1.1);
+} */
+.box{
+    width: 100px;
+    height: 30px;
+    background-color: #CAA05C;
+    color: white;
+    font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 10px 0px 10px ;
+    position: absolute;
+   
+    left: 20px;
+    margin-left: 400px;
+
+
+}
+.inside{
+    display: flex;
+    margin-bottom: 20px;
+
+}
+.inside2{
+    margin-right: 313px;
+    display: flex;
+
+}
+span{
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 20px;
+font-weight: 700;
+line-height: 30.4px;
+color: rgb(89, 88, 93);
+}
+.txt1{
+    font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+font-size: 26px;
+font-weight: 500;
+line-height: 39px;
+color: rgb(28, 28, 29);
+
+}
+.inside2 p{
+    gap: 5px;
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 15px;
+font-weight: 400;
+line-height: 30.4px;
+color: rgb(89, 88, 93);
+}
+.reserve3{
+     margin-top: 15px;
+    width: 150px;
+    height: 33px;
+    border-radius: 30px;
+    border-style: hidden;
+   font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 15px;
+font-weight: 700;
+color: rgb(255, 255, 255);
+background-color: #CAA05C;
+    margin:0px 0px 10px 470px;
+
+    
+}
+.big3{
+        margin-left:4px;
+width: calc(100% - 10px);
+background-color:rgb(202, 160, 92);
+height: 80vh;
+border-radius: 10px;
+margin-bottom: 60px;
+color: white;
+display: flex;
+}
+.content4{
+   padding-left: 200px;
+   padding-top: 160px;
+}
+.big4{
+   padding-left: 66px;
+   /* display: flex; */
+   margin-bottom: 20px;
+   
+   gap: 40px;
+}
+.big5{
+    display: flex;
+    gap: 40px;
+   
+}
+.small{
+    padding-top: 10px;
+    padding-bottom: 80px;
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 400;
+color: rgb(89, 88, 93);
+}
+.small2{
+    font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+font-size: 48px;
+font-weight: 500;
+color: rgb(28, 28, 29);
+
+
+}
+
+.sec{
+    font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+font-size: 48px;
+font-weight: 500;
+line-height: 57.6px;
+color: rgb(202, 160, 92);
+
+}
+
+.content5{
+    background-color: white;
+    width: 190px;
+    height: 200px;
+    border-radius: 20px;
+    color: white;
+    padding-left: 10px;
+
+}
+.small3{
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 30.4px;
+color: rgb(89, 88, 93);
+padding-left: 10px;
+padding-bottom: 100px;
+}
+.content7{
+font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 17px;
+font-weight: 600;
+line-height: 25.5px;
+color: rgb(202, 160, 92);
+}
+.inside4{
+    margin-left: 30px;
+}
+.content6{
+    font-family: "Cal Sans", Helvetica, Arial, sans-serif;
+font-size: 48px;
+font-weight: 500;
+line-height: 57.6px;
+color: rgb(28, 28, 29);
+}
+span2{
+    text-align: left;
+}
+
+.content8{
+    margin-left: 80px;
+    font-family: "Golos Text", Helvetica, Arial, sans-serif;
+font-size: 13px;
+font-weight: 400;
+line-height: 27.4px;
+color: rgb(89, 88, 93);
+
+}
+.big6{
+    margin-top: 90px;
+    background-color: #F2EDE6;
+    display: flex;
+    padding-top: 100px;
+    height: 90vh;
+
+}
+.special{
+    color: white;
+    background-color:#CAA05C;
+    border-radius: px;
+
+
+}
+.list2{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+ padding-left: 350px;
+    background-color:#F2EDE6;
+    border-radius: 20px;
+}
+button{
+    border-style: hidden;
+    border-radius: 15px;
+    width: 90px;
+}
+.big7{
+background-color: #F2EDE6;
+width: 90%;
+margin: auto;
+gap: 15px;
+display: flex;
+padding-bottom: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

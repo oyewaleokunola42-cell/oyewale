@@ -1,0 +1,120 @@
+*{
+    margin: 300;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:rgb(31,31,34); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+    
+
+.text{
+    color: white;
+   margin-top:64px ;
+   margin-left:260px ;
+text-align: left;
+}
+
+.v1{
+    font-size: 20px;
+    font-weight: 30px;
+    padding-top: 30px;
+
+}
+.v2{
+     font-size: 12px;
+    font-weight: 24px;
+
+}
+.v3,.v6,.vol2,.d1,.d3{
+    padding-top: 10px;
+    margin-bottom: 9px;
+
+}
+.v4,.vol,.d4,.d2{
+    padding-left: 3px;
+    width: 510px;
+    height: 42px;
+    color: white;
+    border-radius: 8px;
+    border-style: solid;
+    margin-bottom: 7px;
+}
+.v5{
+    font-size: 12px;
+    font-weight: 24px;
+    padding-top: 6px;
+}
+
+
+.vol3{
+    padding-left: 3px;
+    width: 140px;
+    height: 42px;
+    color: white;
+    border-radius: 8px;
+    border-style: solid;
+    margin-bottom: 7px;
+   margin-right: 35px;
+   padding-right: 14px;
+    
+
+}
+.s1{
+ margin-right: 20px;
+ padding-left: px;
+}
+.s2{
+     padding-left: 3px;
+    width: 140px;
+    height: 42px;
+    color: white;
+    border-radius: 8px;
+    border-style: solid;
+    margin-bottom: 7px;
+    margin-right: 35px;
+       padding-right: 14px;
+
+    
+}
+.s3{
+ padding-left: 3px;
+    width: 140px;
+    height: 42px;
+    color: white;
+    border-radius: 8px;
+    border-style: solid;
+    margin-bottom: 7px;
+       padding-right: 14px;
+
+
+}
+.e2{
+    padding-top: 13px;
+    padding-bottom: 13px
+    ;
+}
+.e1{
+     color: white;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    background-color: cornflowerblue;
+    height: 42px;
+    margin-left: 93px;
+    width:310px ;
+    border-style: hidden;
+    border-radius: 30px;
+
+}
+.e3{
+    color: white;
+    margin-bottom: 10px;
+    margin-top: 2px;
+    height: 42px;
+    margin-left: 93px;
+    width:310px ;
+    border-style: solid;
+    border-color: whitesmoke;
+    border-radius: 30px;
+}
+
+

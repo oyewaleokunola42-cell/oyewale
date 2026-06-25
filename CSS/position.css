@@ -1,0 +1,125 @@
+*{
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.h1{
+    position: static;
+
+}
+.boy{
+    position: relative;
+    background-color:darkgreen;
+    color: white;
+    top: 40px;
+    left: 40px;
+}
+.boy2{
+    position: absolute;
+    background-color: darksalmon;
+    color: white;
+top: 10px;
+left:40px;
+}
+.con{
+    position: relative;
+    width: 140px;
+    height: 150px;
+    background-color: dimgray;
+
+}
+
+.red{
+    width: 40%;
+    height: 200px;
+    background-color: red;
+    position: absolute;
+z-index: 1;
+
+
+}
+
+.bro{
+ width: 40%;
+    height: 200px;
+    background-color:teal;    
+    position: absolute;
+z-index: 10;
+left: 20px;
+}
+.brown{
+ width: 40%;
+    height: 200px;
+    background-color:brown;    
+    position: absolute;
+z-index: 60;
+left: 50px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.you{
+    position:absolute;
+    top: -30px;
+    font-size: 40px;
+}
+
+.noti{
+    position: relative;
+    font-size: 40px;
+    top: 30px;
+    left: 400px;
+}
+.con2{
+    left: 10px;
+    top: 90px;
+   position: absolute;
+    width: 30px;
+    height: 29px;
+    background-color: darkolivegreen;
+}
+.fixed{position: fixed;
+    left: 190vh;
+bottom: 900px;
+}
+.wide{
+    width: 300px;
+    height: 700px;
+}
+.bop2{
+    width: 100%;
+    height: 70px;
+    color:wheat;
+background-color: black;
+padding-left: 40px;
+
+
+}

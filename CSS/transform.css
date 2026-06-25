@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.box1{
+    width: 150px;
+    height: 150px;
+    background-color: mediumpurple;
+/* transform: rotate(30deg); */
+margin: 40px;
+display: flex;
+justify-content: space-between;
+
+}
+.box1:hover{
+    transform: rotate(60deg);
+}
+.booty{
+    padding-left: 300px;
+    position: relative;
+
+}
+.translate,.translate1,.translate2{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    margin-left: 20%;
+}
+.translate:hover{
+    /* transform: translate(x,y); */
+    transform: translate(20px, 80px);
+}
+.translate1:hover{
+    /* transform: translate(x,y); */
+    transform: translateX(600px);
+}
+.translate2:hover{
+    /* transform: translate(x,y); */
+    transform: translateY(-90px);
+}.scale{
+     width: 200px;
+    height: 200px;
+    background-color: rebeccapurple;
+
+}
+.scale:hover{
+   transform: scale(0.2);
+}
+.skewx{
+     width: 200px;
+    height: 200px;
+    background-color: hotpink;
+    margin-left: 300px;
+    
+}
+.skewx:hover{
+    transform: skewX(40px);
+}

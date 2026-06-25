@@ -1,0 +1,235 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box{
+    width: 200px;
+    height: 60px;
+    background-color: cadetblue;
+    animation-iteration-count: infinite;
+    animation-name: back;
+    animation-duration: 4s;
+}
+.box1{
+    width: 200px;
+    height: 60px;
+    background-color: rebeccapurple;
+    animation-name: bac;
+    animation-duration: 8s;
+    animation-delay: 3s;
+}
+@keyframes bac{    
+    from{
+        transform: translateY(0);
+
+    }
+     25%{
+        
+        transform:translateY(50px)
+    }
+    50%{
+        
+        transform: translateX(30px)
+    }
+     75%{
+        
+        transform:translateX(75px)
+    }
+    to{
+      
+        transform: translateX(0);
+    }
+
+
+
+
+}
+.lorem{
+    font-size: 20px;
+    width: 0;
+    
+    overflow: hidden;
+   
+    animation: type 4s steps(10) forwards
+}
+    
+@keyframes type {
+    from{
+        width: 0;
+
+    }
+    to{
+        width: 100%;
+    }
+    
+}
+
+@keyframes back {
+    from{
+        /* startong style */
+        background-color: firebrick;
+    }
+    to{
+        /* finishing style */
+        background-color: cadetblue;
+    }
+    
+}
+.load{
+    margin-top: 40px;
+    width: 50px;
+    height: 50px;
+    border: 1px solid blue;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    border-top: black;
+}
+@keyframes spin {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

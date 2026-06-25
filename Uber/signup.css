@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.sec{
+display:flex;
+flex-direction: column;
+margin: auto;
+    margin-top: 20px;
+    width: 30%;
+}
+
+span{
+    text-align: left;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding-left: 30px;
+    height: 10vh;
+    font-size: 30px;
+    padding-top: 7px;
+    font-weight: 800;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, SegoeUI, Roboto, Helvetica, Arial, sans-serif, AppleColorEmoji, SegoeUIEmoji, SegoeUISymbol;
+font-size: 36px;
+font-weight: 400;
+line-height: normal;
+}
+.label{
+    font-family: -apple-system, BlinkMacSystemFont, SegoeUI, Roboto, Helvetica, Arial, sans-serif, AppleColorEmoji, SegoeUIEmoji, SegoeUISymbol;
+font-size: 24px;
+font-weight: 400;
+line-height: 30px;
+margin-top: 25px;
+color: rgb(0, 0, 0);
+}
+.input{
+display: flex;
+flex-direction: column;
+width: 320px;
+padding: 8px;
+border-radius: 7px;
+margin-bottom: 17px;
+margin-top: 10px;
+background-color: #F3F3F3;
+border-style: hidden;
+}
+
+
+.btn-1{
+     display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 40px;
+    padding: 9px;
+    border-style: hidden;
+    margin-bottom: 8px;
+    border-radius: 7px;
+    background-color: black;
+    color: white;
+        padding: 12px 40px;
+
+    
+
+}
+.text1{
+    font-size: 12px;
+    font-size: 200;
+
+}
+
+.dash{    
+background-color: black;
+height: 1.2px;
+color: black;
+margin-bottom: 30px;
+width: 150px;
+margin-right:7px;
+margin-top: 7px;
+}
+.dash2{
+background-color: black;
+height: 1.2px;
+color: black;
+margin-bottom: 30px;
+width: 146px;
+margin-left: 7px;
+margin-top: 7px;
+}
+
+.flex{
+    display: flex;
+    justify-content: center;
+}
+.butt{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 40px;
+    padding: 12px 40px;
+    border-style: hidden;
+    margin-bottom: 8px;
+    border-radius: 7px;
+    background-color: #E8E8E8;
+    
+}
+.text2{
+  
+    margin-top: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, SegoeUI, Roboto, Helvetica, Arial, sans-serif, AppleColorEmoji, SegoeUIEmoji, SegoeUISymbol;
+font-size: 12px;
+font-weight: 400;
+line-height: 20px;
+color: rgb(94, 94, 94);
+
+}
+@media (max-width:600px) {
+    .btn-1,.input,.butt{
+        width: 86%;
+       margin-left: 6%;
+    }
+    .sec{
+        width: 100%;
+        margin: auto;
+    }
+    .flex{
+        width: 100%;
+        padding-top: 10px;
+    }
+    .label{
+        width: 90%;
+        margin: auto;
+    }
+}
+@media (min-width:600px){
+    /* .label{
+        
+    } */
+
+}
+    
+
+
+
+

@@ -1,0 +1,33 @@
+
+*{
+    background-color: 247, 249, 250;
+    font-family: sans-serif;
+}
+.v2{
+     width: 370px;
+    height: 500px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px black;
+    background-color: white;
+    margin: 130px;
+}
+.v1{
+   padding-left: 10px;
+ padding-top: 10px;
+   
+}
+
+.v3{
+    padding-top: 5px;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 10px;
+}
+.v4{
+    padding-top: 5px;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+    padding-left: 10px;
+}

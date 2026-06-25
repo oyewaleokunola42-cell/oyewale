@@ -1,0 +1,122 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Metropolis, sans-serif;
+
+}
+body{
+    background-color: black;
+}
+
+.section{
+    background-color: blue;
+    width: 100%;
+    color: white;
+    height: 10vh;
+   
+}
+.spring{
+    padding-top: 18px;
+    display: flex;
+/* list-style: none; */
+justify-content: space-between;
+margin-left: 460px;
+}
+.dropdown{
+    position: absolute;
+    width: 27%;
+    height: 75vh;
+    padding:8px 24px 8px 24px;
+    border-radius: 6px;
+line-height: 24px;
+background-color:darkgray;
+box-shadow: 3px 3px 7px gray;
+display: none;
+}
+h3{
+    color:#262A2D;
+}
+.subzero:hover .dropdown{
+    display: block;
+
+}
+.subzero2:hover .dropdown2{
+    display: block;
+
+}
+.dropdown2{
+    position: absolute;
+    width: 27%;
+    height: 32vh;
+    padding:8px 24px 8px 24px;
+    border-radius: 6px;
+line-height: 24px;
+background-color:darkgray;
+box-shadow: 3px 3px 7px gray;
+display: none;
+}
+.sub1:hover .dropdown3{
+    display: block;
+
+}
+.dropdown3{
+    position: absolute;
+    width: 27%;
+    height: auto;
+    padding:8px 24px 8px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+line-height: 34px;
+background-color:darkgray;
+box-shadow: 3px 3px 7px gray;
+display: none;
+}
+.sub2:hover .dropdown4{
+    display: block;
+
+}
+.dropdown4{
+    position: absolute;
+    width: 27%;
+    height: auto;
+    padding:8px 24px 8px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+line-height: 30px;
+background-color:darkgray;
+box-shadow: 3px 3px 7px gray;
+display: none;
+}
+.sub3:hover .dropdown5{
+    display: block;
+
+}
+.dropdown5{
+    position: absolute;
+    width: 27%;
+    height: auto;
+    padding:8px 24px 8px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+line-height: 30px;
+background-color:darkgray;
+box-shadow: 3px 3px 7px gray;
+display: none;
+}
+.sub4:hover .dropdown6{
+    display: block;
+
+}
+.dropdown6{
+    position: absolute;
+    width: 27%;
+    height: auto;
+    padding:8px 24px 8px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+line-height: 30px;
+background-color:darkgray;
+box-shadow: 3px 3px 7px gray;
+display: none;
+}
